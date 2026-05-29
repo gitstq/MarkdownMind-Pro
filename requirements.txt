@@ -1,0 +1,9 @@
+# MarkdownMind 依赖
+# MarkdownMind Dependencies
+
+# 核心依赖 (必需)
+PyYAML>=6.0
+
+# 可选依赖 (增强功能)
+# 如需更强大的YAML解析，可安装:
+# ruamel.yaml>=0.17.0
